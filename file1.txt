@@ -1,4 +1,8 @@
 hello git
 adding a second line
 change
+<<<<<<< HEAD
 master
+=======
+conflict
+>>>>>>> conflict-test
